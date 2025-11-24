@@ -1,0 +1,226 @@
+[
+    {
+        "id": 1,
+        "name": "galleggiante",
+        "quantity": 6,
+        "location": "scaffale 3, box 12",
+        "description": "Interruttore a galleggiante verticale",
+        "image_path": "Screenshot_from_2025-09-29_10-51-29.png"
+    },
+    {
+        "id": 2,
+        "name": "micro servo sg90 9g",
+        "quantity": 10,
+        "location": "scaffale 3, box 17",
+        "description": "Specifiche del servomotore Velocit\u00e0 di corsa senza carico 0,09 \u00b10,01 s/60\u00b0gradi a 4,8 V;Coppia di stallo(4,8V) 1 kg/cm, Tipo Controller analogico, Tensione di esercizio 4,8 V -6,0V, Deviazione angolo di corsa sinistro e destro \u2264 6\u00b0 gradi, Deviazione centratura \u2264 1\u00b0 grado, Angolo massimo 120\u00b0gradi Posizione neutra 1500 \u03bcs, Larghezza di banda morta 7 \u03bcs, Direzione di rotazione Senso antiorario(900\u21922100 \u03bcs),Gamma di larghezza di impulso 900\u21922100 \u03bcs, Intervallo temperatura di esercizio -10\u2103\uff5e50\u2103 ",
+        "image_path": "Screenshot_from_2025-09-29_10-52-39.png"
+    },
+    {
+        "id": 3,
+        "name": "Sensore di vibrazione SW420",
+        "quantity": 3,
+        "location": "scaffale 3, box 12",
+        "description": " ",
+        "image_path": "Screenshot_from_2025-09-29_10-59-31.png"
+    },
+    {
+        "id": 4,
+        "name": "Modulo Microfono",
+        "quantity": 20,
+        "location": "scaffale 3, box 12",
+        "description": " ",
+        "image_path": "Screenshot_from_2025-09-29_11-02-15.png"
+    },
+    {
+        "id": 5,
+        "name": "modulo encoder rotativo con tappo pulsante",
+        "quantity": 10,
+        "location": "scaffale 3, box 12",
+        "description": "con pcb e tappo oppure senza e passthrough",
+        "image_path": "nginx.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Logic levels Converter",
+        "quantity": 12,
+        "location": "scaffale 3, box 12",
+        "description": "3.3 V 5 V TTL levels Bi-directional transfer 4 Channel IIC I2C Logic levels",
+        "image_path": "Screenshot_from_2025-09-29_11-09-08.png"
+    },
+    {
+        "id": 7,
+        "name": "Set di Filettatura Maschi a Tubo NPT ",
+        "quantity": 5,
+        "location": "11xD cassetta attrezzi Stanley",
+        "description": "5 pezzi 1/8\", 1/4\", 3/8\", 1/2\", 3/4\"",
+        "image_path": "box.png"
+    },
+    {
+        "id": 8,
+        "name": "galleggiante gopro",
+        "quantity": 1,
+        "location": "scaffale 3, box22",
+        "description": " ",
+        "image_path": "truenas.png"
+    },
+    {
+        "id": 9,
+        "name": "molla ombrello",
+        "quantity": 1,
+        "location": "scaffale 3, box22",
+        "description": "molla 14cm",
+        "image_path": "Screenshot_from_2025-09-29_11-35-50.png"
+    },
+    {
+        "id": 10,
+        "name": "panno cloth microfibra per lenti occhiali",
+        "quantity": 2,
+        "location": "scaffale 3, box22",
+        "description": "misti",
+        "image_path": "Screenshot_from_2025-09-29_11-36-27.png"
+    },
+    {
+        "id": 11,
+        "name": "Cassa Bluetooth Portatile JBL GO",
+        "quantity": 1,
+        "location": "scaffale 3, box22",
+        "description": "JBL GO Diffusore Bluetooth Portatile, Ricaricabile, Ingresso Aux-In, Vivavoce, Compatibilit\u00e0 Smartphone/Tablet e Dispositivi MP3, Nero Antracite",
+        "image_path": "Screenshot_from_2025-09-29_11-38-25.png"
+    },
+    {
+        "id": 12,
+        "name": "Fibbia per cintura",
+        "quantity": 1,
+        "location": "scaffale 3, box22",
+        "description": " ",
+        "image_path": "Screenshot_from_2025-09-29_11-41-07.png"
+    },
+    {
+        "id": 13,
+        "name": "siringhe",
+        "quantity": 10,
+        "location": "scaffale 3, box 17",
+        "description": "kit di siringhe ed aghi",
+        "image_path": "Screenshot_from_2025-10-04_10-29-08.png"
+    },
+    {
+        "id": 14,
+        "name": "servo motore",
+        "quantity": 10,
+        "location": "scaffale 3, box 17",
+        "description": "misto servo motori ed attachments",
+        "image_path": "Screenshot_from_2025-10-04_10-32-27.png"
+    },
+    {
+        "id": 15,
+        "name": "fotoresistenze photoresistor",
+        "quantity": 10,
+        "location": "scaffale 3, box 12",
+        "description": " ",
+        "image_path": "Screenshot_from_2025-10-04_10-48-27.png"
+    },
+    {
+        "id": 16,
+        "name": "sensore di prossimit\u00e0 infrarossi infrared proximity sensor",
+        "quantity": 1,
+        "location": "scaffale 3, box 12",
+        "description": " ",
+        "image_path": "Screenshot_from_2025-10-04_10-51-23.png"
+    },
+    {
+        "id": 17,
+        "name": "matita, penna, temperino, velcro, block notes, cambretta (punto pinzatrice, punto cambratrice), cambratrice (pinzatrice), elastico, nastrino, adesivo, fil di ferro, indelebile, graffetta (paper clip), righello (ruler), gomma",
+        "quantity": 100,
+        "location": "scaffale 2, box 19",
+        "description": " ",
+        "image_path": "Screenshot_from_2025-10-04_11-02-13.png"
+    },
+    {
+        "id": 18,
+        "name": "filo rame",
+        "quantity": 2,
+        "location": "scaffale 1, box 10xI",
+        "description": "per saldare e per motor coil wiring",
+        "image_path": "Screenshot_from_2025-10-05_11-00-31.png"
+    },
+    {
+        "id": 19,
+        "name": "nokia 1208",
+        "quantity": 1,
+        "location": "scaffale 1, box 10xI",
+        "description": "della nonna",
+        "image_path": "Screenshot_from_2025-10-05_11-02-20.png"
+    },
+    {
+        "id": 20,
+        "name": "kit molle",
+        "quantity": 200,
+        "location": "scaffale 1, box 10xI",
+        "description": "kit molle di tutti i tipi",
+        "image_path": "Screenshot_from_2025-10-05_11-03-47.png"
+    },
+    {
+        "id": 21,
+        "name": "sensore movimento PIR",
+        "quantity": 3,
+        "location": "scaffale 1, box 10xI",
+        "description": " ",
+        "image_path": "Screenshot_from_2025-10-05_11-05-18.png"
+    },
+    {
+        "id": 22,
+        "name": "spring lock washer, rondella anti caduta a spirale",
+        "quantity": 599,
+        "location": "scaffale 1, box 10xI",
+        "description": "kit rondelle anti caduta stainless steel",
+        "image_path": "Screenshot_from_2025-10-05_11-09-27.png"
+    },
+    {
+        "id": 23,
+        "name": "kit transistor",
+        "quantity": 300,
+        "location": "scaffale 1, box 10xI",
+        "description": "kit transistor S8050, S8550, S9012, S9013, S9014, 2N3904, 2N3906, A1015, C1815, 13001 BC327, BC337, TL431, A42, A92",
+        "image_path": "Screenshot_from_2025-10-05_11-13-49.png"
+    },
+    {
+        "id": 24,
+        "name": "kit potenziometri trimmer",
+        "quantity": 150,
+        "location": "scaffale 1, box 10xI",
+        "description": "tanti valori",
+        "image_path": "Screenshot_from_2025-10-05_11-17-36.png"
+    },
+    {
+        "id": 25,
+        "name": "kit transistor mosfet",
+        "quantity": 60,
+        "location": "scaffale 1, box 10xI",
+        "description": "tanti valori",
+        "image_path": "Screenshot_from_2025-10-05_11-18-53.png"
+    },
+    {
+        "id": 26,
+        "name": "kit voltage regulator dc-dc, regolatore di tensione",
+        "quantity": 50,
+        "location": "scaffale 1, box 10xI",
+        "description": "regolatori di tension lm della st",
+        "image_path": "Screenshot_from_2025-10-05_11-21-56.png"
+    },
+    {
+        "id": 27,
+        "name": "ruote hoverboard 8 pollici",
+        "quantity": 2,
+        "location": "scaffale 3, sulla dx",
+        "description": " ",
+        "image_path": "Screenshot_from_2025-10-06_10-48-15.png"
+    },
+    {
+        "id": 28,
+        "name": "guaina pet sleeve",
+        "quantity": 3,
+        "location": "scaffale 3, sulla dx",
+        "description": "tante misure",
+        "image_path": "Screenshot_from_2025-10-06_10-48-54.png"
+    }
+]

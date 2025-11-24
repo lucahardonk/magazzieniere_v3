@@ -1,0 +1,31 @@
+services:
+  magazziniere:
+    environment:
+      NVIDIA_VISIBLE_DEVICES: void
+      TZ: Europe/Rome
+    group_add:
+      - 568
+    image: magazzieniere_v3:latest
+    platform: linux/amd64
+    ports:
+      - host_ip: 0.0.0.0
+        mode: ingress
+        protocol: tcp
+        published: 8001
+        target: 5000
+    privileged: False
+    pull_policy: missing
+    restart: 'no'
+    stdin_open: False
+    tty: False
+    volumes:
+      - bind:
+          create_host_path: True
+          propagation: rprivate
+        read_only: False
+        source: /mnt/nvme_pool/configurations/magazzieniere_v3/data
+        target: /app/data
+        type: bind
+volumes: {}
+x-notes: |
+  # iX App ...

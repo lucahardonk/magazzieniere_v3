@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Modify Item</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; padding: 30px; background: #f9f9f9; }
+        h1 { color: #0077b6; }
+        form { margin: 20px 0; padding: 20px; background: #fff; border-radius: 10px; max-width: 500px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        label { display: block; margin-top: 15px; font-weight: bold; }
+        input, textarea { width: 100%; padding: 10px; margin-top: 5px; border-radius: 6px; border: 1px solid #ccc; }
+        input[type="file"] { border: none; padding-left: 0; }
+        img { max-width: 100%; margin-top: 10px; border: 1px solid #ccc; border-radius: 8px; }
+        button { margin-top: 20px; padding: 10px 20px; background: #00b4d8; color: white; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+        .message { margin-top: 15px; font-weight: bold; color: #d62828; }
+        a { display: inline-block; margin-top: 25px; text-decoration: none; color: #0077b6; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h1>✏️ Modify Item</h1>
+
+    <!-- Lookup Form -->
+    <form method="POST">
+        <label for="lookup_id">Enter Item ID to Modify:</label>
+        <input type="number" name="lookup_id" id="lookup_id" required>
+        <button type="submit">Load Item</button>
+    </form>
+
+    {% if item %}
+    <!-- Update Form -->
+    <form method="POST" enctype="multipart/form-data">
+        <input type="hidden" name="id" value="{{ item.id }}">
+
+        <label>Name:</label>
+        <input type="text" name="name" value="{{ item.name }}" required>
+
+        <label>Quantity:</label>
+        <input type="number" name="quantity" value="{{ item.quantity }}" required>
+
+        <label>Location:</label>
+        <input type="text" name="location" value="{{ item.location }}" required>
+
+        <label>Description:</label>
+        <textarea name="description" rows="3" required>{{ item.description }}</textarea>
+
+        <label>Current Image:</label>
+        <img src="{{ url_for('static', filename='images/' + item.image_path) }}" alt="Current Image">
+
+        <label>Change Image (optional):</label>
+        <input type="file" name="image" accept=".jpg,.jpeg,.png">
+
+        <button type="submit">Update Item</button>
+    </form>
+    {% endif %}
+
+    {% if message %}
+        <div class="message">{{ message }}</div>
+    {% endif %}
+
+    <a href="{{ url_for('index') }}">⬅️ Back to Home</a>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment file
+.env
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Docker build cache / logs 
+*.log
+
+#docker image for nas deployment
+magazzieniere_v3.tar

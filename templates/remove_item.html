@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Remove Item - Magazziniere v3</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fefefe;
+            padding: 30px;
+            color: #333;
+        }
+
+        h1 {
+            color: #d62828;
+        }
+
+        form {
+            margin-top: 20px;
+            padding: 25px 30px;
+            background: #fff3f3;
+            border: 2px solid #ffcccc;
+            border-radius: 12px;
+            width: 360px;
+            box-shadow: 0 2px 8px rgba(214, 40, 40, 0.2);
+        }
+
+        input[type="number"] {
+            padding: 12px;
+            width: 100%;
+            font-size: 16px;
+            margin-top: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            margin-top: 18px;
+            padding: 12px;
+            width: 100%;
+            background-color: #d62828;
+            color: white;
+            font-weight: bold;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #a61e1e;
+        }
+
+        .message {
+            margin-top: 20px;
+            padding: 10px;
+            font-weight: bold;
+            color: #a61e1e;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 25px;
+            text-decoration: none;
+            color: #0077b6;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🗑️ Remove an Item</h1>
+
+    <form method="POST">
+        <label for="item_id"><strong>Enter ID of the item to remove:</strong></label><br>
+        <input type="number" name="item_id" id="item_id" required>
+        <button type="submit">Remove Item</button>
+    </form>
+
+    {% if message %}
+        <div class="message">{{ message }}</div>
+    {% endif %}
+
+    <a href="{{ url_for('index') }}">⬅️ Back to Home</a>
+
+</body>
+</html>

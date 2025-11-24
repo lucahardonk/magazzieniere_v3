@@ -1,0 +1,7 @@
+# Ignore local Postgres data (not needed in image)
+data/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env

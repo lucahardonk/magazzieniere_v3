@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add New Item</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 40px;
+            background-color: #f0f4f8;
+            color: #333;
+        }
+
+        h2 {
+            text-align: center;
+            color: #0077b6;
+            margin-bottom: 30px;
+        }
+
+        form {
+            background: #ffffff;
+            padding: 30px 40px;
+            border-radius: 12px;
+            max-width: 600px;
+            margin: auto;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        label {
+            display: block;
+            margin-top: 18px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 6px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 15px;
+        }
+
+        input[type="file"] {
+            border: none;
+        }
+
+        button {
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: #00b4d8;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        button:hover {
+            background: #0077b6;
+        }
+
+        a {
+            display: block;
+            margin-top: 25px;
+            text-align: center;
+            font-weight: bold;
+            color: #0077b6;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>➕ Add New Inventory Item</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        <label>Name:</label>
+        <input type="text" name="name" required>
+
+        <label>Quantity:</label>
+        <input type="number" name="quantity" required>
+
+        <label>Location:</label>
+        <input type="text" name="location" required>
+
+        <label>Description:</label>
+        <textarea name="description" rows="3" required></textarea>
+
+        <label>Image:</label>
+        <input type="file" name="image" accept=".jpg,.jpeg,.png">
+
+        <button type="submit">Add Item</button>
+    </form>
+
+    <a href="{{ url_for('index') }}">⬅️ Back to Home</a>
+
+</body>
+</html>

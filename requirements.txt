@@ -1,0 +1,15 @@
+# --- Core web framework ---
+Flask>=3.0.3
+
+# --- Fuzzy string matching ---
+rapidfuzz>=3.6.1
+
+# --- File upload and utility helpers ---
+Werkzeug>=3.0.1
+
+# --- Template rendering (used by Flask) ---
+Jinja2>=3.1.3
+
+# --- JSON + security + CLI dependencies of Flask ---
+itsdangerous>=2.2.0
+click>=8.1.7
