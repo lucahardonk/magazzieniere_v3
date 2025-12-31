@@ -57,20 +57,40 @@ def index():
             query_id = int(query)
             selected = next((item for item in items if item["id"] == query_id), None)
         else:
-            # 🔤 Fuzzy search (case-insensitive)
+            # 🔤 Try exact match first (case-insensitive)
             query_lower = query.lower()
-            name_map = {item["name"].lower(): item["name"] for item in items}
-            matches = fuzzy_search(query_lower, list(name_map.keys()))
-
-            if matches:
+            matched_items = []
+            
+            # First try exact full match
+            matched_items = [item for item in items if item["name"].lower() == query_lower]
+            
+            # If no exact match, try exact word match
+            if not matched_items:
+                import re
+                # Create a regex pattern to match the query as a whole word
+                pattern = r'\b' + re.escape(query_lower) + r'\b'
+                matched_items = [item for item in items if re.search(pattern, item["name"].lower())]
+            
+            # If still no match, use fuzzy search
+            if not matched_items:
+                name_map = {item["name"].lower(): item["name"] for item in items}
+                fuzzy_matches = fuzzy_search(query_lower, list(name_map.keys()))
+                
+                if fuzzy_matches:
+                    matches = fuzzy_matches
+                    # Get all items that match the fuzzy results
+                    matched_items = [item for item in items if item["name"].lower() in [m.lower() for m in fuzzy_matches]]
+            
+            # Select the item based on match_index
+            if matched_items:
+                # Build matches list for display
+                matches = [item["name"] for item in matched_items]
                 # Clamp index to valid range
-                match_index = max(0, min(match_index, len(matches) - 1))
-                matched_name = name_map[matches[match_index].lower()]
-                selected = next((item for item in items if item["name"] == matched_name), None)
+                match_index = max(0, min(match_index, len(matched_items) - 1))
+                selected = matched_items[match_index]
     else:
         if items:
             selected = items[0]
-
     return render_template(
         "index.html",
         item=selected,
